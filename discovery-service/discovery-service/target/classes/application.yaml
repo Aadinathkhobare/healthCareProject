@@ -1,0 +1,14 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: DISCOVERY-SERVICE   # ✅ use uppercase (matches standard naming)
+
+eureka:
+  client:
+    register-with-eureka: false    # ✅ Eureka Server does NOT register itself
+    fetch-registry: false          # ✅ It only provides registry info to clients
+
+  server:
+    enable-self-preservation: false   # ✅ optional: disables self-protection during dev/testing
